@@ -16,7 +16,7 @@ PyQuiz - интерактивная викторина по Python. Провер
 Технологии: Python 3, Tkinter, Random.
 
 Запуск:
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/uvInkyuv/Pyquiz.git
 cd PyQuiz
 python main.py
 
@@ -36,7 +36,7 @@ PyQuiz - інтерактивна вікторина з Python. Перевір �
 Технології: Python 3, Tkinter, Random.
 
 Запуск:
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/uvInkyuv/Pyquiz.git
 cd PyQuiz
 python main.py
 
@@ -56,7 +56,7 @@ Features:
 Technologies: Python 3, Tkinter, Random.
 
 Installation:
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/uvInkyuv/Pyquiz.git
 cd PyQuiz
 python main.py
 
